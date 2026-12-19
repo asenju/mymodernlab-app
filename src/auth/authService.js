@@ -25,6 +25,7 @@ class AuthService extends EventEmitter {
 
   logOut() {
     localStorage.removeItem(localStorageKey);
+    localStorage.removeItem("apollo-token");
 
     this.idToken = null;
     this.tokenExpiry = null;
